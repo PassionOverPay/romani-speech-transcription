@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Transcriere audio în romani</string>
+    <string name="title_activity_main">Transcriere audio în romani</string>
+    <string name="package_name">org.romani.speechtotext</string>
+    <string name="custom_url_scheme">org.romani.speechtotext</string>
+</resources>
